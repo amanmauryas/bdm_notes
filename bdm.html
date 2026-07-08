@@ -1,0 +1,868 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Business Data Management (BDM) Course Portfolio</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Patrick+Hand&family=Nunito:wght@400;700&display=swap');
+body{
+background:#f7f2e8;
+background-image:
+radial-gradient(#d8d8d8 .6px, transparent .6px);
+background-size:22px 22px;
+/* font-family:'Nunito',sans-serif; */
+font-family:'Patrick Hand',cursive;
+color:#2d2d2d;
+line-height:1.8;
+max-width:900px;
+margin:auto;
+padding:40px 28px;
+}
+h1,h2,h3,h4{
+font-family:'Patrick Hand',cursive;
+letter-spacing:.5px;
+}
+h1{
+font-size:3rem;
+text-align:center;
+background:#ffe082;
+padding:14px;
+border-radius:16px;
+box-shadow:4px 4px 0 #d7b548;
+}
+h2{
+margin-top:42px;
+padding:12px 18px;
+background:#bbdefb;
+border-left:8px solid #1976d2;
+border-radius:12px;
+}
+h3{
+background:#c8e6c9;
+display:inline-block;
+padding:6px 14px;
+border-radius:12px;
+margin-top:28px;
+}
+h4{
+color:#6a1b9a;
+}
+p,li{font-size:1.05rem;}
+ul li{margin:.45rem 0;}
+blockquote{
+background:#fff8c5;
+border-left:8px solid #ffb300;
+padding:16px 20px;
+border-radius:14px;
+font-style:normal;
+box-shadow:2px 3px 8px rgba(0,0,0,.08);
+position:relative;
+}
+blockquote:before{
+content:"💡";
+font-size:1.4rem;
+margin-right:8px;
+}
+pre{
+background:#fff;
+border:2px dashed #90caf9;
+padding:16px;
+border-radius:14px;
+overflow:auto;
+font-family:Consolas,monospace;
+}
+code{font-size:.95rem;}
+table{
+width:100%;
+border-collapse:collapse;
+background:#fff;
+margin:20px 0;
+border-radius:14px;
+overflow:hidden;
+box-shadow:0 3px 10px rgba(0,0,0,.08);
+}
+th{
+background:#1976d2;
+color:white;
+padding:12px;
+}
+td{
+padding:10px;
+border-bottom:1px solid #eee;
+}
+tr:nth-child(even){background:#f5faff;}
+strong{
+background:linear-gradient(transparent 60%, #fff59d 60%);
+padding:0 2px;
+}
+hr{
+border:none;
+height:3px;
+background:linear-gradient(to right,#42a5f5,#ab47bc,#66bb6a);
+border-radius:10px;
+margin:28px 0;
+}
+.math{background:#eef7ff;padding:2px 6px;border-radius:6px;}
+.quiz-section {
+    background: #f1f8e9;
+    padding: 20px;
+    border-radius: 14px;
+    border: 2px solid #8bc34a;
+    margin-top: 30px;
+}
+.quiz-q {
+    background: #fff;
+    padding: 15px;
+    border-radius: 10px;
+    margin-bottom: 15px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+.correct-ans {
+    color: #2e7d32;
+    font-weight: bold;
+    margin-top: 5px;
+}
+.rationale {
+    font-style: italic;
+    color: #555;
+    font-size: 0.95rem;
+}
+</style>
+</head>
+<body>
+
+<h1 data-heading="Week - 1" dir="auto">Week - 1</h1>
+
+<h2 data-heading="Week 1, Lecture 1: Foundations of Economics & The Technical Myth" dir="auto">Week 1, Lecture 1: Foundations of Economics & The Technical Myth</h2>
+<h3 data-heading="Deconstructing the Subject Structure" dir="auto">Deconstructing the Subject Structure</h3>
+<ul>
+<li dir="auto"><strong>BDM Composition:</strong> The Business Data Management curriculum is structurally divided into three cohesive spaces:
+<ul>
+<li dir="auto"><strong>Business:</strong> The commercial entity, engine, and structural driver of corporate value.<br/></li>
+<li dir="auto"><strong>Data:</strong> The empirical records, raw signals, metrics, and information assets.<br/></li>
+<li dir="auto"><strong>Management:</strong> The optimization processes, choices, strategies, and resource allocation workflows.<br/></li>
+</ul>
+</li>
+<li dir="auto"><strong>The Technical Myth vs. Market Reality:</strong> 
+<ul>
+<li dir="auto"><strong>The Myth:</strong> Technical engineering or data science students often believe their professional utility is strictly limited to writing raw syntax, optimizing data pipelines, and plotting basic independent variables on $X$ and $Y$ axes.<br/></li>
+<li dir="auto"><strong>The Reality:</strong> Organizations do not compensate data scientists merely to plot trend lines. Professional value is generated exclusively through delivering <strong>data-centric solutions</strong>, which require deep foundational understanding of business operations, operational finance, and core economic choices.<br/></li>
+</ul>
+</li>
+</ul>
+
+<h3 data-heading="The Hierarchy of Consumption Criteria" dir="auto">The Hierarchy of Consumption Criteria</h3>
+<ul>
+<li dir="auto"><strong>Needs:</strong> Basic biological and socioeconomic components essential for primitive survival and systemic well-being (e.g., food, clothing, shelter, essential healthcare).<br/></li>
+<li dir="auto"><strong>Wants:</strong> Non-essential commodities or services introduced to elevate the quality of life or provide environmental refreshment once baseline biological needs are satisfied (e.g., streaming services, travel, leisure activities).<br/></li>
+<li dir="auto"><strong>Desires:</strong> Emotion-driven consumption targets. The explicit dividing criteria separating a want from a desire is **affordability and purchasing power**. Dreaming of a high-end luxury vehicle without matching funds remains a desire; it does not translate into economic demand.<br/></li>
+</ul>
+
+<h2 data-heading="Week 1, Lecture 2: The Core Scarcity Framework & Causal Analytics" dir="auto">Week 2, Lecture 2: The Core Scarcity Framework & Causal Analytics</h2>
+<h3 data-heading="Mapping Scarcity to Data Optimization" dir="auto">Mapping Scarcity to Data Optimization</h3>
+<ul>
+<li dir="auto"><strong>Economic Baseline:</strong> Scarcity is short supply relative to unlimited human wants. It acts as the root cause of all economic problems. If resources were infinite, no allocation choices would be required, and the study of economics would dissolve.<br/></li>
+<li dir="auto"><strong>Mathematical Optimization Equivalence:</strong> The core problem of economic scarcity maps directly to standard constrained optimization problems in data science:
+<ul>
+<li dir="auto"><strong>Objective Function:</strong> Maximize system utility, business profits, or model performance metrics ($\text{Maximize } f(x)$).<br/></li>
+<li dir="auto"><strong>Bounding Constraints:</strong> Bounded by tightly fixed, scarce inputs such as computational hardware capacities, finite memory blocks, localized operational budgets, or restricted time horizons ($g(x) \le c$).<br/></li>
+</ul>
+</li>
+</ul>
+
+<h3 data-heading="The Three Structural Causes of Scarcity" dir="auto">The Three Structural Causes of Scarcity</h3>
+<table>
+<thead>
+<tr>
+<th>Scarcity Category</th>
+<th>Underlying Dynamic Mechanics</th>
+<th>Real-World Industry Example</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Demand-Induced</strong></td>
+<td>The aggregate resource supply remains constant, but consumer demand spikes significantly (often driven by rapid population growth or structural demographic shifts).</td>
+<td>A localized urban real estate market facing an immediate housing supply drop due to an influx of tech employees moving to a new enterprise hub.</td>
+</tr>
+<tr>
+<td><strong>Supply-Induced</strong></td>
+<td>The baseline consumer demand remains constant, but the environmental supply capability declines dramatically due to resource degradation or systemic supply chain breakdowns.</td>
+<td>Global semiconductor chip shortages or international crude oil price spikes stemming from geopolitical tensions or choke-point blockages in global trade straits.</td>
+</tr>
+<tr>
+<td><strong>Structural</strong></td>
+<td>The aggregate supply of a resource is sufficient, but unequal distribution channels restrict access for specific consumer segments based on location or demographics.</td>
+<td>Rural villages having significantly lower access to specialized medical infrastructure, banks, or administrative facilities compared to Tier-1 urban spaces.</td>
+</tr>
+</tbody>
+</table>
+
+<h3 data-heading="The Technical Analytics Stack" dir="auto">The Technical Analytics Stack</h3>
+<pre><code>   [ STEP 1: RAW DATA ]     ────────► Tells you "WHAT is currently happening."
+             │                        (Captures real-time empirical logs &amp; noise)
+             ▼
+   [ STEP 2: MACHINE LEARNING ] ──► Tells you "WHAT WILL happen."
+             │                        (Forecasts pricing shifts &amp; predictive trends)
+             ▼
+   [ STEP 3: ECONOMICS ]    ────────► Tells you "WHY it is happening &amp; HOW to control it."
+                                      (Establishes causal mechanisms &amp; policy boundaries)
+</code></pre>
+
+<h2 data-heading="Week 1, Lecture 3: Scale Classifications & Staging Environments" dir="auto">Week 1, Lecture 3: Scale Classifications & Staging Environments</h2>
+<h3 data-heading="The Scale of Analytical Lens: Micro vs. Macro" dir="auto">The Scale of Analytical Lens: Micro vs. Macro</h3>
+<ul>
+<li dir="auto"><strong>The Forest Analogy:</strong> To separate microeconomic scales from macroeconomic scales, use the course's structural forest paradigm:
+<ul>
+<li dir="auto"><strong>Microeconomics (The Individual Tree):</strong> Zooms in to observe the specific behavioral choices, structural decisions, and analytics of individual consumers, households, or specific business entities from the <strong>bottom up</strong> (e.g., customized promotional offers or dynamic pricing strategies deployed on platforms like Swiggy or Zomato).<br/></li>
+<li dir="auto"><strong>Macroeconomics (The Entire Forest):</strong> Zooms out to analyze countrywide aggregates, large-scale systems, and structural dynamics from the <strong>top down</strong> (e.g., tracking total successful daily digital transactions across an entire country, national GDP, state-level inflation metrics, or systemic unemployment data).<br/></li>
+</ul>
+</li>
+</ul>
+
+<h3 data-heading="The Software Deployment Analogy" dir="auto">The Software Deployment Analogy</h3>
+<ul>
+<li dir="auto"><strong>Theoretical Economics (The Staging Environment):</strong> Functions as a localized software sandbox environment or an isolated GitHub development branch. This space is used to construct underlying mathematical structures, draft core algorithms, test correlations, and analyze models under idealized behavioral assumptions away from raw market disruptions.<br/></li>
+<li dir="auto"><strong>The Operational Economy (The Production Environment):</strong> Functions as the live production build pushed directly to the user base. This is the operational ecosystem where theoretical models face real-world market noise, system outages, actual transaction pressures, and the live circulation of financial capital assets.<br/></li>
+</ul>
+
+<h2 data-heading="Week 1, Lecture 4: Theory of Utility & Marginal Dynamics" dir="auto">Week 1, Lecture 4: Theory of Utility & Marginal Dynamics</h2>
+<h3 data-heading="Deconstructing Marginal Utility" dir="auto">Deconstructing Marginal Utility</h3>
+<ul>
+<li dir="auto"><strong>Utility:</strong> The measure of subjective satisfaction or psychological benefit a consumer derives from consuming a given commodity or service. Higher utility triggers a higher willingness to pay.<br/></li>
+<li dir="auto"><strong>Marginal Utility ($MU$):</strong> The explicit incremental increase in total satisfaction generated by the consumption of exactly one additional, consecutive unit of a commodity:
+$$\text{Marginal Utility } (MU) = \frac{\Delta \text{Total Utility}}{\Delta \text{Quantity}}$$
+</li>
+<li dir="auto"><strong>The Law of Diminishing Marginal Utility:</strong> <em>Ceteris paribus</em>, as an individual consumer continuously increases the consumption of an identical item, the incremental utility derived from each additional consecutive unit steadily declines. Overconsumption eventually exhausts satisfaction, causing marginal utility to drop below zero into negative utility (representing discomfort or distress).<br/></li>
+</ul>
+
+<blockquote dir="auto">
+<p><strong>Core Assumptions of the Law of Diminishing Marginal Utility:</strong></p>
+<ol>
+<li dir="auto"><strong>Identical Units:</strong> The units consumed must be highly homogeneous in size, design, and quality (e.g., identical cups of ice cream).<br/></li>
+<li dir="auto"><strong>Continuous Consumption:</strong> The items must be consumed quickly in succession with zero prolonged time breaks between units.<br/></li>
+<li dir="auto"><strong>Rational Actor:</strong> The consumer must be in a stable position to make logical, calculated decisions.<br/></li>
+<li dir="auto"><strong>Standard Scale:</strong> The unit size must be neither abnormally large nor abnormally small.<br/></li>
+</ol>
+</blockquote>
+
+<h3 data-heading="Commercial Pricing Applications" dir="auto">Commercial Pricing Applications</h3>
+<ul>
+<li dir="auto"><strong>Volume Bundling & Step Pricing:</strong> Because a consumer's internal marginal utility drops with each additional item, businesses cannot price subsequent units at the same initial rate if they want to drive higher volume. Companies utilize step-down pricing structures to incentivize additional purchases (e.g., pricing a single backpack at $\text{Rs. } 300$, but structuring a bundle of three backpacks at $\text{Rs. } 750$). This matches the cost curve to the consumer's naturally diminishing utility curve.<br/></li>
+</ul>
+
+<h2 data-heading="Week 1, Lecture 5: Rationality, Trade-offs, & Industrial Sectors" dir="auto">Week 1, Lecture 5: Rationality, Trade-offs, & Industrial Sectors</h2>
+<h3 data-heading="Rational Choices & Opportunity Cost" dir="auto">Rational Choices & Opportunity Cost</h3>
+<ul>
+<li dir="auto"><strong>The Rationality Axiom:</strong> Consumers and organizations act as rational agents who execute decisions based on thorough **cost-benefit analysis**. Choices are finalized when the expected long-term benefits outweigh the total resource costs ($\text{Benefits} > \text{Costs}$). When alternatives are scarce, switching costs heavily dictate consumer flexibility (elasticity).<br/></li>
+<li dir="auto"><strong>Opportunity Cost Defined:</strong> The explicit value, profit margin, or structural benefit of the next best alternative that must be sacrificed, rejected, or given up to finalize a chosen path.<br/></li>
+</ul>
+<blockquote dir="auto">
+<p><strong>Case Study: The Hyper-Local Grocery Dilemma</strong></p>
+<ul>
+<li dir="auto"><strong>Option A (Local Convenience):</strong> Purchasing groceries at a corner store immediately adjacent to your home at the maximum retail price (MRP). The opportunity cost of this choice is the extra money spent, which could have been saved or utilized elsewhere.<br/></li>
+<li dir="auto"><strong>Option B (Supermarket Discount):</strong> Driving 20 minutes to a larger supermarket to purchase the same goods at a discount. The opportunity cost of this choice is the 20 minutes of time spent traveling, which could have been allocated to studying, rest, or alternative productive work.<br/></li>
+</ul>
+</blockquote>
+
+<h3 data-heading="The Four Classification Tiers of Economic Sectors" dir="auto">The Four Classification Tiers of Economic Sectors</h3>
+<ul>
+<li dir="auto"><strong>1. Primary Sector (Extraction Layer):</strong> Direct extraction or harvesting of raw materials from natural resources and ecosystems (e.g., agriculture, mining, deep-sea fishing, forestry). Driven by a <strong>red-collar</strong> workforce, it historically contributes roughly $17\%$ of national GDP.<br/></li>
+<li dir="auto"><strong>2. Secondary Sector (Transformation Layer):</strong> The mechanical processing, refining, and manufacturing of raw materials into finished, tangible goods (e.g., factory textile production, chemical refining, auto manufacturing). Driven by a <strong>blue-collar</strong> workforce, it contributes roughly $27\%$ of GDP.<br/></li>
+<li dir="auto"><strong>3. Tertiary Sector (Service Layer):</strong> The delivery of intangible services, logistics, commercial operations, and support networks that bridge the processing factory lines to final consumers (e.g., banking, transport, retail distribution apps, hospitality). Driven by a <strong>white-collar</strong> workforce, it dominates the landscape, contributing roughly $54\%$ of GDP.<br/></li>
+<li dir="auto"><strong>4. Quaternary Sector (Intellectual Layer):</strong> High-level informational services dedicated to advanced scientific research and development (R&D), advanced software architecture design, data science methodologies, and public education systems.<br/></li>
+</ul>
+
+<div class="quiz-section">
+    <h3>Week 1 Evaluation Quiz (Semester Exam Rigor)</h3>
+    
+    <div class="quiz-q">
+        <p><strong>Q1. A lead systems architect is configuring a localized container environment to run stress simulations on a newly designed optimization algorithm under idealized behavioral assumptions. This staging sandboxed state is classified under which domain?</strong></p>
+        <ul>
+            <li>A) The live operational Economy, because it handles algorithmic variables that eventually simulate financial data.</li>
+            <li>B) Theoretical Economics, because it functions as a controlled development branch dedicated to testing mathematical models and behavioral assumptions.</li>
+            <li>C) Macroeconomics, because the stress simulation algorithm will process large-scale datasets.</li>
+            <li>D) The Primary Sector, because raw code forms the primitive starting asset of a data pipeline.</li>
+        </ul>
+        <div class="correct-ans">Correct Option: B</div>
+        <div class="rationale">Economics represents the theoretical staging environment and modeling sandbox (akin to a local GitHub branch), while the economy represents the live production build where real asset streams flow.</div>
+    </div>
+
+    <div class="quiz-q">
+        <p><strong>Q2. Suppose a data science team faces a severe computing hardware bottleneck: their system has a fixed physical ceiling of 16GB of RAM, making it impossible to train a multi-billion parameter neural network. In BDM theory, this physical asset limitation represents which core concept?</strong></p>
+        <ul>
+            <li>A) A structural demand shift across the software landscape.</li>
+            <li>B) An intangible service delivery defect within the quaternary sector.</li>
+            <li>C) The reality of economic scarcity acting as a bounding constraint ($g(x) \le c$) within an optimization problem.</li>
+            <li>D) An organizational myth proving that code operates independently of resource values.</li>
+        </ul>
+        <div class="correct-ans">Correct Option: C</div>
+        <div class="rationale">Scarcity refers to the physical or financial constraints that bound an objective function. This forces data scientists or business managers to optimize their allocation models within finite resource limits.</div>
+    </div>
+
+    <div class="quiz-q">
+        <p><strong>Q3. A data analyst at a corporate logistics firm tracks a nationwide increase in consumer price indexes alongside systemic unemployment rates across all transportation hubs. What is the explicit scale and categorization of this data tracking lens?</strong></p>
+        <ul>
+            <li>A) Microeconomics, because the tracking is conducted by an individual corporate firm.</li>
+            <li>B) Macroeconomics, because it focuses on systemic, countrywide aggregates and whole-system metrics.</li>
+            <li>C) Working Capital optimization, because transportation logs require daily operational balancing.</li>
+            <li>D) Tangible production goods analysis, because transportation networks physically lift manufactured items.</li>
+        </ul>
+        <div class="correct-ans">Correct Option: B</div>
+        <div class="rationale">Following the forest analogy, microeconomics evaluates the individual tree (specific entities or users), while macroeconomics analyzes the entire forest (countrywide systemic indicators like national inflation and aggregate unemployment indices).</div>
+    </div>
+
+    <div class="quiz-q">
+        <p><strong>Q4. An automated dynamic pricing portal at a multi-city consumer platform runs into a regional service failure due to a localized transit strike. The logs indicate what occurred, but the team must use microeconomic theory to explain the underlying customer behavioral trends and design price-control measures. How does this align with the technical analytics stack?</strong></p>
+        <ul>
+            <li>A) Data provides the predictive forecast; Machine Learning uncovers the causal 'why'.</li>
+            <li>B) Data records what is happening; Economics diagnoses why it is happening and determines how to control the system.</li>
+            <li>C) Machine Learning tracks empirical past noise; Data removes the need for economic behavioral assumptions.</li>
+            <li>D) Economics cleans the raw dataset; Machine Learning determines the long-term policy interventions.</li>
+        </ul>
+        <div class="correct-ans">Correct Option: B</div>
+        <div class="rationale">The analytics stack explicitly places raw data as descriptive of current happenings, machine learning as the predictive engine for future metrics, and economics as the causal diagnostic tool for systemic interventions.</div>
+    </div>
+
+    <div class="quiz-q">
+        <p><strong>Q5. A platform marketplace prices its primary cloud database utility tool at $\text{Rs. } 500$ for a single standalone seat, but packages a tiered commercial bundle of 3 synchronized seats at a discounted rate of $\text{Rs. } 1200$. Which foundational principle explains this corporate pricing structure?</strong></p>
+        <ul>
+            <li>A) The expansion of supply-induced structural scarcity metrics.</li>
+            <li>B) The Law of Diminishing Marginal Utility, requiring a step-down per-unit price to align with declining incremental consumer satisfaction.</li>
+            <li>C) The transition of a service output from the tertiary layer to a primary agricultural red-collar layer.</li>
+            <li>D) An increase in theoretical staging noise requiring fixed capital asset liquidations.</li>
+        </ul>
+        <div class="correct-ans">Correct Option: B</div>
+        <div class="rationale">Because a consumer's marginal utility declines with each additional consecutive unit consumed, companies use step pricing or volume bundling to lower the per-unit cost. This matches the price to the user's naturally diminishing satisfaction curve.</div>
+    </div>
+</div>
+
+<hr/>
+
+<h1 data-heading="Week - 2" dir="auto">Week - 2</h1>
+<h2 data-heading="Week 2, Lecture 1: Introduction to Demand and Supply" dir="auto">Week 2, Lecture 1: Introduction to Demand and Supply</h2>
+<h3 data-heading="Fundamentals and Business Decision-Making" dir="auto">Fundamentals and Business Decision-Making</h3>
+<ul>
+<li dir="auto"><strong>Core Foundation:</strong> Demand and supply form the fundamental foundation for business decision-making across both strategic and operational scopes.<br/>
+</li>
+<li dir="auto"><strong>Operational/Tactical Decisions:</strong> Understanding these principles helps businesses manage day-to-day operations, including:
+<ul>
+<li dir="auto">Determining production volumes (how much to produce).<br/>
+</li>
+<li dir="auto">Setting product pricing.<br/>
+</li>
+<li dir="auto">Managing inventory levels.<br/>
+</li>
+</ul>
+</li>
+<li dir="auto"><strong>Strategic Decisions:</strong> Long-term business planning also relies on demand and supply analysis, specifically for:
+<ul>
+<li dir="auto">Planning entry into new markets.<br/>
+</li>
+<li dir="auto">Developing and launching new products or services.<br/>
+</li>
+</ul>
+</li>
+</ul>
+<h3 data-heading="Role of a Business Data Analyst" dir="auto">Role of a Business Data Analyst</h3>
+<ul>
+<li dir="auto"><strong>Data-Driven Predictions:</strong> Organizations rely on data analysts to move past baseline assumptions and utilize actual market data to:
+<ul>
+<li dir="auto">Predict customer behavior and forecast sales.<br/>
+</li>
+<li dir="auto">Optimize product pricing and manage production schedules.<br/>
+</li>
+<li dir="auto">Reduce operational and financial risks.<br/>
+</li>
+</ul>
+</li>
+<li dir="auto"><strong>Pattern Identification:</strong> Analysts are expected to look at market data to identify shifting demand patterns and evaluate changes in competition to understand their impact on prices.<br/>
+</li>
+</ul>
+<h2 data-heading="Week 2, Lecture 2: Basic Concepts of Demand and Supply" dir="auto">Week 2, Lecture 2: Basic Concepts of Demand and Supply</h2>
+<h3 data-heading="Defining the Market" dir="auto">Defining the Market</h3>
+<ul>
+<li dir="auto"><strong>The Marketplace:</strong> A physical or virtual platform where a group of buyers (seeking products/services) and sellers (offering products/services) interact at a given point in time.<br/>
+</li>
+<li dir="auto"><strong>Market Formats:</strong>
+<ul>
+<li dir="auto"><strong>Organized Markets:</strong> Homogeneous spaces where buyers and sellers meet at specific times and places (e.g., farmers' markets or traditional <em>mandis</em>).<br/>
+</li>
+<li dir="auto"><strong>Unorganized Markets:</strong> Scattered setups where buyers and sellers interact at random times or locations (e.g., independent, scattered street vendors).<br/>
+</li>
+</ul>
+</li>
+</ul>
+<h3 data-heading="Market Structures and Levels of Competition" dir="auto">Market Structures and Levels of Competition</h3>
+<ul>
+<li dir="auto"><strong>Competitive Market:</strong> A market consisting of numerous buyers and sellers where no single individual or small group can influence the price. Prices are strictly determined by free market forces.<br/>
+</li>
+<li dir="auto"><strong>Perfect Competition:</strong> Defined by two main characteristics:
+<ol>
+<li dir="auto">The goods or services offered for sale are highly homogeneous (similar or identical).</li>
+<li dir="auto">Buyers and sellers are so abundant that no single entity has the bargaining power to influence the final market price.</li>
+</ol>
+</li>
+<li dir="auto"><strong>Monopoly (Monopolistic Market):</strong> A market structure featuring only a <strong>single seller</strong> with extremely high bargaining power (e.g., IRCTC for railway ticketing in India).<br/>
+</li>
+<li dir="auto"><strong>Oligopoly (Oligopolistic Market):</strong> A market structure dominated by a <strong>few sellers</strong> (typically fewer than 10 players), where pricing is heavily influenced by the entities with high negotiation power rather than free market forces (e.g., the Indian telecom industry).<br/>
+</li>
+</ul>
+<h3 data-heading="Deconstructing Demand" dir="auto">Deconstructing Demand</h3>
+<ul>
+<li dir="auto"><strong>Economic Definition:</strong> Demand is the specific quantity of a good or service that consumers are both <strong>willing and able</strong> to purchase at different price points over a given period of time.<br/>
+</li>
+<li dir="auto"><strong>Key Components of Demand:</strong>
+<ul>
+<li dir="auto"><strong>Willingness to Buy:</strong> The baseline desire, want, or need for a product.<br/>
+</li>
+<li dir="auto"><strong>Ability to Buy (Purchasing Power):</strong> Having the financial means to afford the product. Note: Pure desire without purchasing power (e.g., dreaming of a luxury car without the funds) is classified simply as a desire, not economic demand.<br/>
+</li>
+<li dir="auto"><strong>Price and Time Dependency:</strong> Quantity changes depending on the price point, and it must always be measured over a specific timeframe.<br/>
+</li>
+</ul>
+</li>
+<li dir="auto"><strong>The Law of Demand:</strong> <em>Ceteris paribus</em> (all other things remaining the same), when the price of a product rises, the quantity demanded falls; conversely, when the price falls, the quantity demanded rises.<br/>
+</li>
+<li dir="auto"><strong>Demand Schedule vs. Demand Curve:</strong>
+<ul>
+<li dir="auto"><strong>Demand Schedule:</strong> A tabular display of data showing the exact relationship between various price points and the corresponding quantities demanded.<br/>
+</li>
+<li dir="auto"><strong>Demand Curve:</strong> A visual, graphical representation of the demand schedule. Price is plotted on the Y-axis and quantity demanded is plotted on the X-axis. The curve is <strong>downward sloping</strong> because higher prices reduce the quantity demanded.<br/>
+</li>
+</ul>
+</li>
+<li dir="auto"><strong>Individual vs. Market Demand:</strong> Market demand is the aggregate summation of all individual demands for a product or service within a market at a specific price point over a given timeframe.<br/>
+</li>
+</ul>
+<h3 data-heading="Deconstructing Supply" dir="auto">Deconstructing Supply</h3>
+<ul>
+<li dir="auto"><strong>Economic Definition:</strong> Supply is the quantity of a good or service that sellers are both <strong>willing and able</strong> to offer for sale at various price points during a specified timeframe.<br/>
+</li>
+<li dir="auto"><strong>Key Components of Supply:</strong>
+<ul>
+<li dir="auto"><strong>Willingness to Sell:</strong> Driven by profit motivation; higher prices yield higher profit margins, encouraging suppliers to offer more goods.<br/>
+</li>
+<li dir="auto"><strong>Ability to Sell (Capacity):</strong> The structural limits or manufacturing constraints of a business (e.g., a factory with a maximum output limit of 10,000 units cannot supply more than that limit, regardless of price).<br/>
+</li>
+</ul>
+</li>
+<li dir="auto"><strong>The Law of Supply:</strong> <em>Ceteris paribus</em>, when the price of a good or service increases, the quantity supplied also increases; when the price falls, the quantity supplied decreases.<br/>
+</li>
+<li dir="auto"><strong>Supply Schedule vs. Supply Curve:</strong>
+<ul>
+<li dir="auto"><strong>Supply Schedule:</strong> A tabular visualization of data matching price points with the quantities a seller is willing to put on the market.<br/>
+</li>
+<li dir="auto"><strong>Supply Curve:</strong> A graphical depiction of the supply schedule, which is <strong>upward sloping</strong>. This upward slope shows that as the price increases on the Y-axis, the quantity supplied on the X-axis rises due to the increased profitability of sales.<br/>
+</li>
+</ul>
+</li>
+</ul>
+<h2 data-heading="Week 2, Lecture 3: Market Equilibrium and Shifts in Curves" dir="auto">Week 2, Lecture 3: Market Equilibrium and Shifts in Curves</h2>
+<h3 data-heading="Shifts vs. Movements Along the Demand Curve" dir="auto">Shifts vs. Movements Along the Demand Curve</h3>
+<ul>
+<li>
+    <strong>Movement Along the Curve:</strong>
+    Occurs strictly due to a change in the product's own price.
+    For example, if a tax causes cigarette prices to rise from
+    \(2\)
+    to
+    \(4\),
+    the quantity demanded drops along the existing curve.
+</li>
+<li dir="auto"><strong>Shift of the Demand Curve:</strong> Occurs when an external variable alters buyers' desire to purchase, changing the quantity demanded at <em>every</em> given price point.
+<ul>
+<li dir="auto">An <strong>increase in demand</strong> shifts the curve to the <strong>right</strong>.<br/>
+</li>
+<li dir="auto">A <strong>decrease in demand</strong> shifts the curve to the <strong>left</strong>.<br/>
+</li>
+</ul>
+</li>
+</ul>
+<h3 data-heading="Variables that Shift the Demand Curve" dir="auto">Variables that Shift the Demand Curve</h3>
+<ul>
+<li dir="auto"><strong>Income Levels:</strong>
+<ul>
+<li dir="auto"><strong>Normal Goods:</strong> An increase in consumer income leads to an increase in demand (shifting the curve right).<br/>
+</li>
+<li dir="auto"><strong>Inferior Goods:</strong> An increase in income causes demand to drop because consumers substitute the product for a better alternative (e.g., taking a personal car instead of a public bus).<br/>
+</li>
+</ul>
+</li>
+<li dir="auto"><strong>Prices of Related Goods:</strong>
+<ul>
+<li dir="auto"><strong>Substitute Goods:</strong> Products used in place of one another (e.g., ice cream and frozen yogurt). A fall in the price of one reduces the demand for the other.<br/>
+</li>
+<li dir="auto"><strong>Complementary Goods:</strong> Products consumed together (e.g., ice cream and hot fudge). A fall in the price of one increases the demand for the other.<br/>
+</li>
+</ul>
+</li>
+<li dir="auto"><strong>Consumer Preferences and Tastes:</strong> Structural trends or cultural changes influence demand. For example, a rising fitness trend increases the demand for health products like protein shakes.<br/>
+</li>
+<li dir="auto"><strong>Future Expectations:</strong> Consumer perceptions of upcoming changes shift current behavior. Expecting a future fuel price hike prompts consumers to increase their petrol purchases immediately.<br/>
+</li>
+<li dir="auto"><strong>Size of the Buyer Segment:</strong> An expansion of the consumer base shifts demand upward. For example, opening a new factory that employs 2,000 people will trigger a surge in local demand for consumer and durable goods.<br/>
+</li>
+</ul>
+<blockquote dir="auto">
+<p><strong>Case Study: Public Policy on Cigarette Smoking (Demand Side)</strong></p>
+<ul>
+<li dir="auto"><strong>Strategy 1 (Shifting the Curve):</strong> The government launches public health advertisements regarding the dangers of smoking. This alters consumer tastes, shifting the entire demand curve to the left—reducing consumption even though the price remains unchanged.<br/>
+</li>
+<li dir="auto"><strong>Strategy 2 (Movement Along the Curve):</strong> The government levies heavy taxes on suppliers, forcing them to raise retail prices. The price increase triggers a downward movement along the same curve, reducing the quantity demanded.<br/>
+</li>
+</ul>
+</blockquote>
+<h3 data-heading="Shifts in the Supply Curve" dir="auto">Shifts in the Supply Curve</h3>
+<ul>
+<li dir="auto"><strong>Input Prices:</strong> An increase in the cost of raw materials, labor, or production inputs makes a product less profitable, causing a decrease in supply (shifting the curve left).<br/>
+</li>
+<li dir="auto"><strong>Technological Advancements:</strong> Progress in technology and process mechanization reduces manufacturing labor costs and boosts production efficiency. This creates economies of scale and shifts the supply curve to the right.<br/>
+</li>
+<li dir="auto"><strong>Future Expectations:</strong> If a firm expects market prices to surge in the future, it may temporarily store current production to sell later, reducing the immediate market supply.<br/>
+</li>
+<li dir="auto"><strong>Number of Sellers:</strong> A change in the total capacity of the industry shifts the curve. If multiple suppliers exit a business sector, the overall industry capacity falls, shifting supply to the left.<br/>
+</li>
+</ul>
+<h3 data-heading="Market Equilibrium" dir="auto">Market Equilibrium</h3>
+<ul>
+<li dir="auto"><strong>The Equilibrium State:</strong> Reached at the exact intersection where the demand curve and the supply curve meet. At this point, the quantity supplied perfectly matches the quantity demanded.<br/>
+</li>
+<li dir="auto"><strong>Equilibrium Price &amp; Quantity:</strong> The specific price that balances the market, leaving no shortage or excess inventory. Free markets naturally adjust toward this balanced state.<br/>
+</li>
+</ul>
+<pre><code>  Price
+    |          / (Supply)
+    |  \      /
+    |   \    / 
+    |----\--/ &lt;-- Equilibrium Price
+    |     \/  
+    |     /\
+    |    /  \
+    |   /    \ (Demand)
+----+---------+-------
+    |     |
+         Equilibrium Quantity
+</code></pre>
+<ul>
+<li dir="auto"><strong>Market Imbalances:</strong>
+<ul>
+<li dir="auto"><strong>Surplus (Excess Supply):</strong> Occurs when the market price is set <em>above</em> the equilibrium price. Sellers are eager to supply large quantities, but buyers are unwilling to purchase at that high price. Businesses respond by cutting prices to clear inventory, naturally driving the price back down to equilibrium.<br/>
+</li>
+<li dir="auto"><strong>Shortage (Excess Demand):</strong> Occurs when the market price sits <em>below</em> the equilibrium price. Consumers demand a high volume, but sellers lack the profit motivation or capacity to produce enough units. Sellers respond by raising prices, driving the market back up to equilibrium.<br/>
+</li>
+</ul>
+</li>
+</ul>
+<blockquote dir="auto">
+<p><strong>Case Study: Seasonal Weather Shifts (Ice Cream Market)</strong> An unusually hot summer acts as an external variable that raises consumer demand for ice cream at all price points, shifting the demand curve from <span class="math math-inline is-loaded"><mjx-container class="MathJax" jax="CHTML"><mjx-math class="MJX-TEX"><mjx-msub><mjx-mi class="mjx-i"><mjx-c class="mjx-c1D437 TEX-I"></mjx-c></mjx-mi><mjx-script style="vertical-align: -0.15em;"><mjx-mn class="mjx-n" size="s"><mjx-c class="mjx-c31"></mjx-c></mjx-mn></mjx-script></mjx-msub></mjx-math></mjx-container></span> to <span class="math math-inline is-loaded"><mjx-container class="MathJax" jax="CHTML"><mjx-math class="MJX-TEX"><mjx-math class="MJX-TEX"><mjx-msub><mjx-mi class="mjx-i"><mjx-c class="mjx-c1D437 TEX-I"></mjx-c></mjx-mi><mjx-script style="vertical-align: -0.15em;"><mjx-mn class="mjx-n" size="s"><mjx-c class="mjx-c32"></mjx-c></mjx-mn></mjx-script></mjx-msub></mjx-math></mjx-container></span>. Because supply capacity remains unchanged, this shift creates a new equilibrium point, resulting in both a higher equilibrium price and a larger equilibrium quantity.</p>
+</blockquote>
+<h2 data-heading="Week 2, Lecture 4: Elasticity of Demand" dir="auto">Week 2, Lecture 4: Elasticity of Demand</h2>
+<h3 data-heading="Defining Elasticity" dir="auto">Defining Elasticity</h3>
+<ul>
+<li dir="auto"><strong>Core Concept:</strong> Elasticity measures the precise degree of responsiveness of one changing variable with respect to a change in another variable.<br/>
+</li>
+<li dir="auto"><strong>Price Elasticity of Demand:</strong> Measures how substantially the quantity demanded responds to a change in the product's price.
+<ul>
+<li dir="auto"><strong>Elastic Demand:</strong> The quantity demanded responds significantly to a price change. A small increase in price leads to a large drop in demand.<br/>
+</li>
+<li dir="auto"><strong>Inelastic Demand:</strong> The quantity demanded shows minor or minimal responsiveness to a change in price.<br/>
+</li>
+</ul>
+</li>
+</ul>
+<h3 data-heading="Determinants of Demand Elasticity" dir="auto">Determinants of Demand Elasticity</h3>
+<ul>
+<li dir="auto"><strong>Availability of Close Substitutes:</strong> If a product has many direct competitors (e.g., butter), consumers can easily switch if prices rise, making demand highly elastic. If a product is unique with few alternatives (e.g., eggs), demand is inelastic.<br/>
+</li>
+<li dir="auto"><strong>Necessities vs. Luxuries:</strong> Essential goods or services (e.g., vital doctor visits or petrol) have highly inelastic demand because consumers must buy them. Non-essential or luxury goods (e.g., a Netflix subscription) are highly elastic and quick to be canceled when prices rise.<br/>
+</li>
+<li dir="auto"><strong>Market Definition Scope:</strong>
+<ul>
+<li dir="auto"><strong>Narrowly Defined Markets:</strong> Highly specific items (e.g., vanilla ice cream) have highly elastic demand because alternative options are abundant.<br/>
+</li>
+<li dir="auto"><strong>Broadly Defined Markets:</strong> General categories (e.g., the food industry as a whole) are inelastic because finding direct substitutes for an entire category is difficult.<br/>
+</li>
+</ul>
+</li>
+<li dir="auto"><strong>Time Horizon:</strong> Demand becomes increasingly elastic over longer periods. If fuel prices jump, consumers cannot change their habits immediately (inelastic in the short run), but over time they will transition to electric vehicles or public transit (elastic in the long run).<br/>
+</li>
+</ul>
+<h3 data-heading="Computing Price Elasticity of Demand" dir="auto">Computing Price Elasticity of Demand</h3>
+<p dir="auto">The mathematical formula used to determine the level of elasticity is the ratio of percentage changes:</p>
+<p dir="auto"><span class="math math-block is-loaded"><mjx-container class="MathJax" display="true" jax="CHTML"><mjx-math class="MJX-TEX" display="true" style="margin-left: 0px; margin-right: 0px;"><mjx-mtext class="mjx-n"><mjx-c class="mjx-c50"></mjx-c><mjx-c class="mjx-c72"></mjx-c><mjx-c class="mjx-c69"></mjx-c><mjx-c class="mjx-c63"></mjx-c><mjx-c class="mjx-c65"></mjx-c><mjx-c class="mjx-c20"></mjx-c><mjx-c class="mjx-c45"></mjx-c><mjx-c class="mjx-c6C"></mjx-c><mjx-c class="mjx-c61"></mjx-c><mjx-c class="mjx-c73"></mjx-c><mjx-c class="mjx-c74"></mjx-c><mjx-c class="mjx-c69"></mjx-c><mjx-c class="mjx-c63"></mjx-c><mjx-c class="mjx-c69"></mjx-c><mjx-c class="mjx-c74"></mjx-c><mjx-c class="mjx-c79"></mjx-c><mjx-c class="mjx-c20"></mjx-c><mjx-c class="mjx-c6F"></mjx-c><mjx-c class="mjx-c66"></mjx-c><mjx-c class="mjx-c20"></mjx-c><mjx-c class="mjx-c44"></mjx-c><mjx-c class="mjx-c65"></mjx-c><mjx-c class="mjx-c6D"></mjx-c><mjx-c class="mjx-c61"></mjx-c><mjx-c class="mjx-c6E"></mjx-c><mjx-c class="mjx-c64"></mjx-c></mjx-mtext><mjx-mo class="mjx-n" space="4"><mjx-c class="mjx-c3D"></mjx-c></mjx-mo><mjx-mfrac space="4"><mjx-frac type="d"><mjx-num><mjx-nstrut type="d"></mjx-nstrut><mjx-mrow><mjx-mi class="mjx-n"><mjx-c class="mjx-c25"></mjx-c></mjx-mi><mjx-mtext class="mjx-n"><mjx-c class="mjx-cA0"></mjx-c><mjx-c class="mjx-c43"></mjx-c><mjx-c class="mjx-c68"></mjx-c><mjx-c class="mjx-c61"></mjx-c><mjx-c class="mjx-c6E"></mjx-c><mjx-c class="mjx-c67"></mjx-c><mjx-c class="mjx-c65"></mjx-c><mjx-c class="mjx-c20"></mjx-c><mjx-c class="mjx-c69"></mjx-c><mjx-c class="mjx-c6E"></mjx-c><mjx-c class="mjx-c20"></mjx-c><mjx-c class="mjx-c51"></mjx-c><mjx-c class="mjx-c75"></mjx-c><mjx-c class="mjx-c61"></mjx-c><mjx-c class="mjx-c6E"></mjx-c><mjx-c class="mjx-c74"></mjx-c><mjx-c class="mjx-c69"></mjx-c><mjx-c class="mjx-c74"></mjx-c><mjx-c class="mjx-c79"></mjx-c><mjx-c class="mjx-c20"></mjx-c><mjx-c class="mjx-c44"></mjx-c><mjx-c class="mjx-c65"></mjx-c><mjx-c class="mjx-c6D"></mjx-c><mjx-c class="mjx-c61"></mjx-c><mjx-c class="mjx-c6E"></mjx-c><mjx-c class="mjx-c64"></mjx-c><mjx-c class="mjx-c66"></mjx-c><mjx-c class="mjx-c64"></mjx-c></mjx-mtext></mjx-mrow></mjx-num><mjx-dbox><mjx-dtable><mjx-line type="d"></mjx-line><mjx-row><mjx-den><mjx-dstrut type="d"></mjx-dstrut><mjx-mrow><mjx-mi class="mjx-n"><mjx-c class="mjx-c25"></mjx-c></mjx-mi><mjx-mtext class="mjx-n"><mjx-c class="mjx-cA0"></mjx-c><mjx-c class="mjx-c43"></mjx-c><mjx-c class="mjx-c68"></mjx-c><mjx-c class="mjx-c61"></mjx-c><mjx-c class="mjx-c6E"></mjx-c><mjx-c class="mjx-c67"></mjx-c><mjx-c class="mjx-c65"></mjx-c><mjx-c class="mjx-c20"></mjx-c><mjx-c class="mjx-c69"></mjx-c><mjx-c class="mjx-c6E"></mjx-c><mjx-c class="mjx-c20"></mjx-c><mjx-c class="mjx-c50"></mjx-c><mjx-c class="mjx-c72"></mjx-c><mjx-c class="mjx-c69"></mjx-c><mjx-c class="mjx-c63"></mjx-c><mjx-c class="mjx-c65"></mjx-c></mjx-mtext></mjx-mrow></mjx-den></mjx-row></mjx-dtable></mjx-dbox></mjx-frac></mjx-mfrac></mjx-math></mjx-container></span></p>
+<ul>
+<li dir="auto"><strong>Elastic:</strong> Ratio <span class="math math-inline is-loaded"><mjx-container class="MathJax" jax="CHTML"><mjx-math class="MJX-TEX"><mjx-mo class="mjx-n"><mjx-c class="mjx-c3E"></mjx-c></mjx-mo><mjx-mn class="mjx-n" space="4"><mjx-c class="mjx-c31"></mjx-c></mjx-mn></mjx-math></mjx-container></span> (e.g., if a <span class="math math-inline is-loaded"><mjx-container class="MathJax" jax="CHTML"><mjx-math class="MJX-TEX"><mjx-mn class="mjx-n"><mjx-c class="mjx-c31"></mjx-c><mjx-c class="mjx-c30"></mjx-c></mjx-mn><mjx-mi class="mjx-n"><mjx-c class="mjx-c25"></mjx-c></mjx-mi></mjx-math></mjx-container></span> price increase results in a <span class="math math-inline is-loaded"><mjx-container class="MathJax" jax="CHTML"><mjx-math class="MJX-TEX"><mjx-mn class="mjx-n"><mjx-c class="mjx-c32"></mjx-c><mjx-c class="mjx-c30"></mjx-c></mjx-mn><mjx-mi class="mjx-n"><mjx-c class="mjx-c25"></mjx-c></mjx-mi></mjx-math></mjx-container></span> drop in quantity demanded, the elasticity coefficient is <span class="math math-inline is-loaded"><mjx-container class="MathJax" jax="CHTML"><mjx-math class="MJX-TEX"><mjx-mn class="mjx-n"><mjx-c class="mjx-c32"></mjx-c></mjx-mn></mjx-math></mjx-container></span>, indicating high elasticity).<br/>
+</li>
+<li dir="auto"><strong>Inelastic:</strong> Ratio <span class="math math-inline is-loaded"><mjx-container class="MathJax" jax="CHTML"><mjx-math class="MJX-TEX"><mjx-mo class="mjx-n"><mjx-c class="mjx-c3C"></mjx-c></mjx-mo><mjx-mn class="mjx-n" space="4"><mjx-c class="mjx-c31"></mjx-c></mjx-mn></mjx-math></mjx-container></span> (The percentage shift in quantity is smaller than the percentage change in price).<br/>
+</li>
+<li dir="auto"><strong>Unit Elastic:</strong> Ratio <span class="math math-inline is-loaded"><mjx-container class="MathJax" jax="CHTML"><mjx-math class="MJX-TEX"><mjx-mo class="mjx-n"><mjx-c class="mjx-c3D"></mjx-c></mjx-mo><mjx-mn class="mjx-n" space="4"><mjx-c class="mjx-c31"></mjx-c></mjx-mn></mjx-math></mjx-container></span> (The percentage changes match exactly).<br/>
+</li>
+</ul>
+<h3 data-heading="The Five Elasticity Classifications" dir="auto">The Five Elasticity Classifications</h3>
+<table>
+<thead>
+<tr>
+<th>Type</th>
+<th>Description</th>
+<th>Graphical Shape</th>
+<th>Example</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Perfect Inelastic</strong></td>
+<td>Quantity demanded remains totally constant regardless of price changes.</td>
+<td>Perfectly vertical line.</td>
+<td>Life-saving insulin for diabetics.</td>
+</tr>
+<tr>
+<td><strong>Inelastic</strong></td>
+<td>Percentage change in quantity is smaller than the percentage change in price.</td>
+<td>Steep downward slope.</td>
+<td>Vital medicines, petrol.</td>
+</tr>
+<tr>
+<td><strong>Unit Elastic</strong></td>
+<td>Percentage change in quantity is exactly equal to the percentage change in price.</td>
+<td>Proportional curve.</td>
+<td>Theoretical market baseline.</td>
+</tr>
+<tr>
+<td><strong>Elastic</strong></td>
+<td>Percentage change in quantity is larger than the percentage change in price.</td>
+<td>Flat/shallow downward slope.</td>
+<td>Branded clothing, restaurants.</td>
+</tr>
+<tr>
+<td><strong>Perfect Elastic</strong></td>
+<td>Any tiny increase above the baseline price drops demand to zero.</td>
+<td>Perfectly horizontal line.</td>
+<td>Highly commoditized markets.</td>
+</tr>
+</tbody>
+</table>
+<h3>Impact of Elasticity on Total Revenue</h3>
+
+<p>
+    Total revenue is computed by multiplying the quantity sold by the market price:
+</p>
+
+$$
+\text{Total Revenue} = \text{Price}~(P) \times \text{Quantity}~(Q)
+$$
+
+<ul>
+
+    <li>
+        <strong>When Demand is Elastic:</strong>
+        Price and total revenue move in <strong>opposite directions</strong>.
+        If a business raises its price, the drop in quantity sold ($Q$) is so large that it outweighs the higher price,
+        causing total revenue to fall.
+    </li>
+
+    <li>
+        <strong>When Demand is Inelastic:</strong>
+        Price and total revenue move in the <strong>same direction</strong>.
+        If a business raises its price, the drop in quantity sold ($Q$) is minimal, meaning the higher price per unit
+        increases total revenue.
+    </li>
+
+    <li>
+        <strong>When Demand is Unit Elastic:</strong>
+        Total revenue remains unchanged when prices change because the percentage change in quantity demanded exactly
+        offsets the percentage change in price.
+    </li>
+
+</ul>
+<h2 data-heading="Week 2, Lecture 5: Elasticity of Supply and Production Scale" dir="auto">Week 2, Lecture 5: Elasticity of Supply and Production Scale</h2>
+<h3 data-heading="Price Elasticity of Supply" dir="auto">Price Elasticity of Supply</h3>
+<ul>
+<li dir="auto"><strong>Core Concept:</strong> Measures how much the quantity supplied by producers shifts in response to a change in price.
+<ul>
+<li dir="auto"><strong>Elastic Supply:</strong> Quantity supplied changes significantly when market prices change. This requires flexible production capabilities.<br/>
+</li>
+<li dir="auto"><strong>Inelastic Supply:</strong> Quantity supplied shows minimal change when prices shift, typically because the firm faces strict resource constraints.<br/>
+</li>
+</ul>
+</li>
+</ul>
+<h3 data-heading="Constraints Leading to Inelastic Supply" dir="auto">Constraints Leading to Inelastic Supply</h3>
+<p dir="auto">Sellers become constrained and unable to adjust production due to several factors:</p>
+<ul>
+<li dir="auto"><strong>Capacity Constraints:</strong> Operating at maximum capacity utilization (e.g., <span class="math math-inline is-loaded"><mjx-container class="MathJax" jax="CHTML"><mjx-math class="MJX-TEX"><mjx-mn class="mjx-n"><mjx-c class="mjx-c39"></mjx-c><mjx-c class="mjx-c39"></mjx-c></mjx-mn><mjx-mi class="mjx-n"><mjx-c class="mjx-c25"></mjx-c></mjx-mi><mjx-mo class="mjx-n" space="3"><mjx-c class="mjx-c2212"></mjx-c></mjx-mo><mjx-mn class="mjx-n" space="3"><mjx-c class="mjx-c39"></mjx-c><mjx-c class="mjx-c38"></mjx-c></mjx-mn><mjx-mi class="mjx-n"><mjx-c class="mjx-c25"></mjx-c></mjx-mi></mjx-math></mjx-container></span>) prevents a factory from increasing output even if higher prices make it profitable.<br/>
+</li>
+<li dir="auto">Production Time: Lots of time required to produce items makes immediate supply changes difficult.<br/>
+</li>
+<li dir="auto"><strong>Resource Procurement:</strong> Difficulties in obtaining necessary raw materials or skilled labor limit production adjustments.<br/>
+</li>
+</ul>
+<h3 data-heading="Key Variables Impacting Supply Elasticity" dir="auto">Key Variables Impacting Supply Elasticity</h3>
+<ul>
+<li dir="auto"><strong>Time Horizon:</strong> Supply is highly inelastic in the short run but becomes increasingly elastic over the long run. A car manufacturer cannot build a new factory overnight to meet a price surge, but it can expand capacity over several years.<br/>
+</li>
+<li dir="auto"><strong>Availability of Spare Capacity:</strong> A factory operating at low capacity (e.g., <span class="math math-inline is-loaded"><mjx-container class="MathJax" jax="CHTML"><mjx-math class="MJX-TEX"><mjx-mn class="mjx-n"><mjx-c class="mjx-c34"></mjx-c><mjx-c class="mjx-c30"></mjx-c></mjx-mn><mjx-mi class="mjx-n"><mjx-c class="mjx-c25"></mjx-c></mjx-mi><mjx-mo class="mjx-n" space="3"><mjx-c class="mjx-c2212"></mjx-c></mjx-mo><mjx-mn class="mjx-n" space="3"><mjx-c class="mjx-c35"></mjx-c><mjx-c class="mjx-c30"></mjx-c></mjx-mn><mjx-mi class="mjx-n"><mjx-c class="mjx-c25"></mjx-c></mjx-mi></mjx-math></mjx-container></span>) has high elasticity because it can quickly ramp up production without major investments.<br/>
+</li>
+<li dir="auto"><strong>Availability of Inputs:</strong> Unrestricted access to raw materials and skilled labor increases elasticity. For example, a software firm can scale its services quickly if skilled software engineers are readily available.<br/>
+</li>
+<li dir="auto"><strong>Nature of the Product:</strong> Perishable goods (e.g., fresh fruits and vegetables) or highly unique items have highly inelastic supply because they spoil quickly or cannot be reproduced.<br/>
+</li>
+<li dir="auto"><strong>Technological Capability:</strong> Automation and advanced technology increase production yields and allow firms to scale supply more flexibly.<br/>
+</li>
+<li dir="auto"><strong>Government Regulations:</strong> Heavy regulatory oversight, licensing requirements, and strict compliance protocols (e.g., in the mining sector) create long delays, reducing supply elasticity.<br/>
+</li>
+</ul>
+<h3>Computing Price Elasticity of Supply</h3>
+
+<p>
+    Calculated using the ratio of percentage changes in quantity and price:
+</p>
+
+$$
+\text{Price Elasticity of Supply}
+=
+\frac{\%\text{ Change in Quantity Supplied}}
+{\%\text{ Change in Price}}
+$$
+
+<blockquote>
+
+    <p><strong>Sample Calculation</strong></p>
+
+    <p>
+        If a <strong>$10\%$</strong> increase in the price of milk allows dairy farmers
+        to expand their output by <strong>$20\%$</strong>, the elasticity coefficient is
+
+        $$
+        \frac{20\%}{10\%}=2
+        $$
+
+        Since
+
+        $$
+        2>1
+        $$
+
+        the supply is <strong>highly elastic</strong>.
+    </p>
+
+</blockquote>
+
+<h3>Supply Elasticity Curves and Classifications</h3>
+
+<ul>
+
+    <li>
+        <strong>Perfect Inelastic ($E_s=0$):</strong>
+        Supply remains completely fixed regardless of price changes
+        (e.g., a fixed plot of land or a rare painting).
+    </li>
+
+    <li>
+        <strong>Inelastic ($E_s&lt;1$):</strong>
+                Price changes produce a smaller percentage change in supply.
+    </li>
+
+    <li>
+        <strong>Unit Elastic ($E_s=1$):</strong>
+        The percentage change in supply equals the percentage change in price.
+    </li>
+
+    <li>
+        <strong>Elastic ($E_s&gt;1$):</strong>
+        A small price change produces a relatively larger change in supply.
+    </li>
+
+    <li>
+        <strong>Perfect Elastic ($E_s=\infty$):</strong>
+        Suppliers can supply any quantity at one price but none below it.
+    </li>
+
+</ul>
+
+<h3>Critical Economic Case Studies</h3>
+
+<h4>Case Study 1: The Paradox of Technological Advancement in Agriculture</h4>
+
+<ul>
+
+    <li>
+        <strong>Scenario:</strong>
+        Agricultural researchers develop a high-yield hybrid wheat crop.
+    </li>
+
+    <li>
+        <strong>Market Dynamics:</strong>
+        Technology shifts the <strong>Supply Curve</strong> to the right while demand remains relatively inelastic.
+    </li>
+
+    <li>
+        <strong>Result:</strong>
+        The equilibrium price falls. Since demand is inelastic, total revenue decreases despite higher production.
+    </li>
+
+    <li>
+        <strong>Policy Paradox:</strong>
+        Governments sometimes pay farmers not to cultivate crops in order to reduce supply and stabilize prices.
+    </li>
+
+</ul>
+
+<h4>Case Study 2: The 1970s OPEC Oil Embargo</h4>
+
+<ul>
+
+    <li>
+        <strong>Short-Term Effects:</strong>
+        Supply reduction increased prices because both demand and supply were highly inelastic.
+    </li>
+
+    <li>
+        <strong>Long-Term Effects:</strong>
+        Higher prices encouraged new oil exploration, energy conservation, and fuel-efficient technologies, making the
+        market more elastic over time.
+    </li>
+
+</ul>
+<h3 data-heading="Production Scale: Economies of Scale vs. Economies of Scope" dir="auto">Production Scale: Economies of Scale vs. Economies of Scope</h3>
+<pre><code>      ECONOMIES OF SCALE                        ECONOMIES OF SCOPE
+Production of a SINGLE product in bulk       Production of MULTIPLE varied products
+    
+      [ Mass Production ]                       [ Resource Sharing ]
+               │                                         │
+               ▼                                         ▼
+   Spreads Fixed Costs Across                Allocates Same Staff/Equipment
+      More Units Produced                       Across Lines A, B, and C
+               │                                         │
+               ▼                                         ▼
+Per-Unit Production Cost Drops              Overall Production Cost Drops
+</code></pre>
+<h4 data-heading="Economies of Scale" dir="auto">Economies of Scale</h4>
+<ul>
+<li dir="auto"><strong>Definition:</strong> Cost savings that occur when a business expands production volume for a single product.<br/>
+</li>
+<li dir="auto"><strong>Mechanism:</strong> As output grows, the average cost per unit falls because fixed overhead costs are distributed across a larger number of units.<br/>
+</li>
+<li dir="auto"><strong>Business Benefit:</strong> Lower average costs improve profit margins and allow companies to offer bulk discounts, shifting the supply curve to the right and creating a competitive advantage.<br/>
+</li>
+</ul>
+<h4 data-heading="Economies of Scope" dir="auto">Economies of Scope</h4>
+<ul>
+<li dir="auto"><strong>Definition:</strong> Cost savings achieved by producing a wider variety of related products rather than specializing in just one.<br/>
+</li>
+<li dir="auto"><strong>Mechanism:</strong> Savings come from sharing internal resources—such as manufacturing equipment, distribution networks, or personnel—across multiple product lines.<br/>
+</li>
+<li dir="auto"><strong>Business Benefit:</strong> Instead of hiring separate teams for every product, a company can allocate the same operational resources across three different lines, reducing total production costs and improving diversification efficiency.</li>
+
+</ul>
+</body>
+<script>
+    window.MathJax = {
+        tex: {
+            inlineMath: [['$', '$'], ['\\(', '\\)']],
+            displayMath: [['$$', '$$']]
+        }
+    };
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+</html>
